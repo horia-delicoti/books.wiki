@@ -2,6 +2,6 @@
 
 **# In progress**
 
-LearningthebashShell,3rdEdition
+* LearningthebashShell,3rdEdition
 
 **# Read**
