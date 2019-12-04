@@ -1,6 +1,7 @@
 **# To read**
 * i3
 * vim
+* git
 
 **# In progress**
 
