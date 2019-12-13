@@ -1,4 +1,5 @@
 **# To read**
+* Regex
 * i3
 * vim
 * git
