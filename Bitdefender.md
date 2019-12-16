@@ -6,6 +6,6 @@
 
 **# In progress**
 
-* [Puppet Cookbook](https://www.puppetcookbook.com/)
+* [Puppet Cookbook](https://www.puppetcookbook.com/) [16 dec - 3 ian]
 
 **# Read**
