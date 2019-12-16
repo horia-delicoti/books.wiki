@@ -4,6 +4,7 @@
 * vim
 * git
 * [SSH Mastery](https://www.amazon.com/SSH-Mastery-OpenSSH-PuTTY-Tunnels/dp/1470069717)
+  - https://www.ssh.com/ssh/key
 
 **# In progress**
 
